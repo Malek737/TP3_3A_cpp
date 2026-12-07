@@ -1,7 +1,7 @@
 #include "Product.h"
 
 
-Product::Product(const std::string& title, const std::string& description, int quantity,int price): _id(_nextId++), _title(title),
+Product::Product(const std::string& title, const std::string& description, int quantity,int price): _title(title),
  _description(description),_quantity(quantity),_price(price) {}
 
 int Product::getId() const { return _id; }
