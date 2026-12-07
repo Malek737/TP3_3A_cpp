@@ -1,5 +1,6 @@
-#include <iostream>
- int main() {
-std::cout <<"hello dev" ;
+#include "Magasin.h"
+
+int main() {
+    Magasin easyStore;   
     return 0;
- }
+}
