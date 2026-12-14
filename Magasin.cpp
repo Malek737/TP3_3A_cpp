@@ -22,3 +22,8 @@ void Magasin::find_Me(std::string name){
             std::cout<< _products[i]<<std::endl;
         }
 }
+
+void Magasin::afficherClients(std::string nom){
+
+    //parcours de tableau  tets si nom =i[nom] else i[id]
+}
